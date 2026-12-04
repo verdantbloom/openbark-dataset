@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenBark clip",
+  "type": "object",
+  "required": ["clip_id", "dog_id", "situation", "audio_file", "license"],
+  "properties": {
+    "clip_id":   {"type": "string"},
+    "dog_id":    {"type": "string", "description": "Stable per-dog ID; splits are made by dog"},
+    "breed":     {"type": "string"},
+    "age_years": {"type": ["number", "null"]},
+    "sex":       {"enum": ["", "female", "male"]},
+    "size":      {"enum": ["", "small", "medium", "large"]},
+    "situation": {"enum": ["doorbell", "stranger", "wants_food", "wants_out", "play",
+                           "alone", "other_dog", "pain_startle", "other"]},
+    "outcome":   {"type": "string"},
+    "audio_file":{"type": "string"},
+    "license":   {"const": "CC-BY-4.0"},
+    "submitted_utc": {"type": "string"}
+  }
+}
