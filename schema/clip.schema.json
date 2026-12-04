@@ -14,7 +14,7 @@
                            "alone", "other_dog", "pain_startle", "other"]},
     "outcome":   {"type": "string"},
     "audio_file":{"type": "string"},
-    "license":   {"const": "CC-BY-4.0"},
+    "license":   {"const": "CC0-1.0"},
     "submitted_utc": {"type": "string"}
   }
 }
